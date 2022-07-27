@@ -2,9 +2,9 @@
 1. Introduction to mini-internet  
   1.1 [General Instructions](1.1._general_instruction)   
   1.2 [Your mini-Internet](1.2._your_mini_internet)  
-  1.3 [Tools to help you](1.3._tools)  
 2. Tutorial   
-  2.1. [Accessing your devices](2.1._accessing_your_device)        
+  2.0. [Accessing your devices](2.0._accessing_your_device)        
+  2.1. [Tools to help you](2.1._tools)  
   2.2. [Configuring a host](2.2._configuring_a_host)   
   2.3. [Configuring Open vSwitch](2.3._configuring_open_vswitch)   
   2.4. [Configuring 6in4 tunnels](2.4._configuring_6in4_tunnels)   
