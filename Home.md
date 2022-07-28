@@ -55,7 +55,7 @@ The tutorial section explains how to:
 - [VPN configuration](../2.-Tutorial/2.6-VPN-configuration) to show you how to access the mini-Internet over a VPN connection (for the bonus question).
 - [RPKI configuration](../2.-Tutorial/2.7-RPKI-configuration) to explain you how to use RPKI to better secure your BGP routing process.
 
-Finally we have a [list of frequently asked questions](../3.-Frequently-Asked-Questions) that we will also continue to update during the project. --> -->
+Finally we have a [list of frequently asked questions](../3.-Frequently-Asked-Questions) that we will also continue to update during the project. -->
 
 <!-- 
 ## Mini-Internet website
