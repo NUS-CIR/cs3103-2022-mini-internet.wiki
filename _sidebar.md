@@ -11,7 +11,7 @@
   2.4. [Configuring 6in4 tunnels](2.4._configuring_6in4_tunnels)   
   2.5. Configuring IP routers      
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.1. [The FRRouting CLI](2.5.1._FRRouting_cli)     
-&nbsp;&nbsp;&nbsp;&nbsp;2.5.2. [Router interfaces](2.5.3._configure_static_routers)    
+&nbsp;&nbsp;&nbsp;&nbsp;2.5.2. [Router interfaces](2.5.2._configure_router_interfaces)    
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.3. [Static routes](2.5.3._configure_static_routers)    
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.4. [OSPF](2.5.4._configure_ospf)   
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.5. [BGP](2.5.5._configure_bgp)   
