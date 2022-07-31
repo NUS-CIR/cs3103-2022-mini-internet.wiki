@@ -20,5 +20,4 @@
   3.1. [Overview](3.0._overview_assignment)     
   3.2. [Assignment 1](3.1._assignment1)   
   3.3. [Assignment 2](3.2._assignment2)   
-  3.4. [Assignment 3](3.3._assignment3)   
 4. [FAQ](4._FAQ)
