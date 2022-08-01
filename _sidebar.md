@@ -1,7 +1,7 @@
 0. [Routing Project Overview](Home)
 1. Introduction to mini-internet  
-  1.1  [General Instructions](1.1._general_instruction)   
-  1.2  [Your mini-Internet](1.2._your_mini_internet)   
+  1.1. [General Instructions](1.1._general_instruction)   
+  1.2. [Your mini-Internet](1.2._your_mini_internet)   
   1.3. [Submssion instruction](1.3._submission_instruction)
 2. Tutorial   
   2.0. [Accessing your devices](2.0._accessing_your_device)        
