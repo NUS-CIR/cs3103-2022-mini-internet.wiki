@@ -2,7 +2,6 @@
 1. Introduction to mini-internet  
   1.1. [General Instructions](1.1._general_instruction)   
   1.2. [Your mini-Internet](1.2._your_mini_internet)   
-  1.3. [Submssion instruction](1.3._submission_instruction)
 2. Tutorial   
   2.0. [Accessing your devices](2.0._accessing_your_device)        
   2.1. [Tools to help you](2.1._tools)  
@@ -20,4 +19,5 @@
   3.1. [Overview](3.0._overview_assignment)     
   3.2. [Assignment 1](3.1._assignment1)   
   3.3. [Assignment 2](3.2._assignment2)   
+  3.3. [Submssion instruction](3.3._submission_instruction)
 4. [FAQ](4._FAQ)
