@@ -16,7 +16,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.5. [BGP](2.5.5._configure_bgp)   
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.6. [BGP policies](2.5.6._configure_bgp_policies)   
 3. Assignment   
-  3.1. [Outline](3.0._overview_assignment)     
+  3.1. [Outline](3.0._outline)     
   3.2. [Questions](3.1._overview)   
   3.3. [Assignment](3.2._assignment)   
   3.3. [Submssion instruction](3.3._submission_instruction)
