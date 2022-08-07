@@ -32,32 +32,31 @@ This interface is virtually identical to the one used by actual network operator
 
 ## Table of contents
 
-This wiki consists of four main parts, an introduction, a tutorial, an assignment and and a FAQ section.
-<!-- 
-- [General instructions](../1.-Assignment/1.1-General-Instructions) about the project, including **submission instructions**.
-- [An overview](../1.-Assignment/1.2-Your-mini-Internet) of the mini-Internet and the network you will configure.
-- [The tasks you need to solve](../1.-Assignment/1.3-Questions) and what to include in your final report.
-- [The tools to help](../1.-Assignment/1.4-Tools-to-help-you) you testing and verifying your configuration.
+This wiki consists of four main parts, an introduction, a tutorial, an assignment and a FAQ section.
+
+- [General instructions](1.1._general_instruction) about the project, including **submission instructions**.
+- [An overview](1.2_your_mini_internet) of the mini-Internet and the network you will configure.
+- [The tasks you need to solve](3.1._outline), including what to include in your final report, and submission instruction.
+- [The tools to help](4._FAQ) you testing and verifying your configuration.
+
 
 The tutorial section explains how to:
 
-- [Access your devices](../2.-Tutorial/2.1-Accessing-your-devices) such as routers, switches and hosts.
-- [Configure a host](../2.-Tutorial/2.2-Configuring-a-host) to e.g., give it an IP address.
-- [Configure an Open vSwitch](../2.-Tutorial/2.3-Configuring-Open-vSwitch) to enable layer 2 connectivity.
-- [Configure 6in4 tunnels](../2.-Tutorial/2.4-Configure-6in4-tunnels) to allow IPv6 traffic to be forwarded over an IPv4 network.
+- [Access your devices](2.0._accessing_your_device) such as routers, switches and hosts.
+- [Built-in tools](2.1._tools) you can use for this project, such as measurement container and mini-internet homepage for checking connectivity and more.
+- [Configure a host](2.2._configuring_a_host) to e.g., give it an IP address.
+- [Configure an Open vSwitch](2.3._configuring_open_vswitch) to enable layer 2 connectivity.
+- [Configure 6in4 tunnels](2.4._configuring_6in4_tunnels) to allow IPv6 traffic to be forwarded over an IPv4 network.
 - Configure IP routers to establish layer 3 connectivity within one AS and between ASes. More precisely, this part of the tutorial covers:
-   * [The FRRouting CLI](../2.-Tutorial/2.5-Configuring-IP-routers/2.5.1-The-FRRouting-CLI) which you use to configure the routers.
-   * [Interface configuration](../2.-Tutorial/2.5-Configuring-IP-routers/2.5.2-Configuring-router-interfaces), e.g. how you can configure IP addresses.
-   * [Static route configuration](../2.-Tutorial/2.5-Configuring-IP-routers/2.5.3-Configure-static-routes) to precisely steer the forwarding behavior of certain traffic.
-   * [OSPF configuration](../2.-Tutorial/2.5-Configuring-IP-routers/2.5.4-Configure-OSPF) to establish connectivity within your AS.
-   * [BGP configuration](../2.-Tutorial/2.5-Configuring-IP-routers/2.5.5-Configure-BGP) to establish connectivity between different ASes.
-   * [BGP policies](../2.-Tutorial/2.5-Configuring-IP-routers/2.5.6-Configure-BGP-policies) to give you more control over how the traffic is forwarded inside your AS.
-- [VPN configuration](../2.-Tutorial/2.6-VPN-configuration) to show you how to access the mini-Internet over a VPN connection (for the bonus question).
-- [RPKI configuration](../2.-Tutorial/2.7-RPKI-configuration) to explain you how to use RPKI to better secure your BGP routing process.
+   * [The FRRouting CLI](2.5.1._FRRouting_cli) which you use to configure the routers.
+   * [Interface configuration](2.5.2._configure_router_interfaces), e.g. how you can configure IP addresses.
+   * [Static route configuration](2.5.3._configure_static_routers.md) to precisely steer the forwarding behavior of certain traffic.
+   * [OSPF configuration](2.5.4._configure_ospf) to establish connectivity within your AS.
+   * [BGP configuration](2.5.5._configure_bgp) to establish connectivity between different ASes.
+   * [BGP policies](2.5.6._configure_bgp_policies) to give you more control over how the traffic is forwarded inside your AS.
+<!-- - [VPN configuration](../2.-Tutorial/2.6-VPN-configuration) to show you how to access the mini-Internet over a VPN connection (for the bonus question).
+- [RPKI configuration](../2.-Tutorial/2.7-RPKI-configuration) to explain you how to use RPKI to better secure your BGP routing process. -->
 
-Finally we have a [list of frequently asked questions](../3.-Frequently-Asked-Questions) that we will also continue to update during the project. -->
-
-<!-- 
 ## Mini-Internet website
 
 Aside from this wiki, there is also the mini-Internet website that provides the following information and tools:
@@ -66,8 +65,8 @@ Aside from this wiki, there is also the mini-Internet website that provides the 
 - A connectivity matrix that will tell you with whom your AS is directly connected.
 - A BGP looking glass service, which is a service that shows you the routing tables of nearly every router in the mini-Internet.
 - A BGP policy analyzer that highlights ASes which implement BGP policies violating the expected business relationships.
-- A link to the website of your Certificate Authority, from where you can issue Route Origin Authorizations using RPKI.
+<!-- - A link to the website of your Certificate Authority, from where you can issue Route Origin Authorizations using RPKI. -->
 
-We describe these tools later in the wiki and explain when and how to use them.
-The mini-Internet website is available at [duvel.ethz.ch](https://duvel.ethz.ch).
+We describe these tools and explain when and how to use them.
+Please refer to the [link](2.1._tools) to figure out how to access the mini-internet website.
 
