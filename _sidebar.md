@@ -1,4 +1,4 @@
-0. [Project Overview](Home)
+0. [Home](Home)
 1. Introduction to mini-internet  
   1.1. [General Instructions](1.1._general_instruction)   
   1.2. [Your mini-Internet](1.2._your_mini_internet)   
@@ -15,9 +15,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.4. [OSPF](2.5.4._configure_ospf)   
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.5. [BGP](2.5.5._configure_bgp)   
 &nbsp;&nbsp;&nbsp;&nbsp;2.5.6. [BGP policies](2.5.6._configure_bgp_policies)   
+3. [FAQ](4._FAQ)
 <!-- 3. Assignment   
   3.1. [Outline](3.0._outline)     
   3.2. [Questions](3.1._questions)   
   3.3. [Assignment](3.2._assignment)   
   3.3. [Submssion instruction](3.3._submission_instruction) -->
-3. [FAQ](4._FAQ)

@@ -83,7 +83,7 @@ This wiki consists of three parts:
 
 ## Mini-Internet website
 
-Aside from this wiki, there is also the mini-Internet website (accessible only within NUS at http://ocna0.d2.comp.nus.edu.sg) that provides the following information and tools:
+Apart from this wiki, there is also the mini-Internet website (accessible only within NUS at http://ocna0.d2.comp.nus.edu.sg) that provides the following information and tools:
 
 - The list of the interconnections between the different ASes.
 - A connectivity matrix that will tell you with whom your AS can reach.
