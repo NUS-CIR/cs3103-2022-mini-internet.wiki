@@ -61,7 +61,7 @@ This wiki consists of three parts:
       * [OSPF configuration](2.5.4._configure_ospf) to establish connectivity within your AS.
       * [BGP configuration](2.5.5._configure_bgp) to establish connectivity between different ASes.
       * [BGP policies](2.5.6._configure_bgp_policies) to give you more control over how the traffic is forwarded inside your AS.
-- 3.0 [FAQ](4._FAQ.md)
+- 3.0 [FAQ](4._FAQ)
 
 
 <!-- The tutorial section explains how to: -->
