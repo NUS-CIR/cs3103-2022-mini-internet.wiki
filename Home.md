@@ -30,7 +30,7 @@ virtual routers, running the [FRRouting software routing suite](https://frroutin
 You will configure the virtual switches and routers through a Command Line Interface (CLI).
 This interface is virtually identical to the one used by actual network operators.
 
-## Your Assignments
+<!-- ## Your Assignments
 
 This project is divided into three assignments (which will be released gradually):
 
@@ -39,6 +39,7 @@ This project is divided into three assignments (which will be released gradually
 - Assignment 3: Inter-domain Routing (15 marks)
 
 You are expected to work on the project in groups of up to 3 members. 
+-->
 
 ## About this Wiki
 
